@@ -1,0 +1,26 @@
+/* ============================================
+   INDEX.CSS - Global Base Styles
+   ============================================
+   
+   Sets up smooth theme transitions at the
+   document level for seamless dark/light switching
+   ============================================ */
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Smooth transitions for theme switching on all elements */
+*,
+*::before,
+*::after {
+  transition: background-color 0.3s ease, 
+              border-color 0.3s ease, 
+              box-shadow 0.3s ease;
+}
